@@ -1,0 +1,28 @@
+{
+  "name": "varlock-next-client-repro",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "varlock typegen && next typegen && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@varlock/nextjs-integration": "^0.3.1",
+    "next": "16",
+    "react": "19",
+    "react-dom": "19",
+    "varlock": "^0.6.4"
+  },
+  "overrides": {
+    "@next/env": "npm:@varlock/nextjs-integration"
+  }
+}
